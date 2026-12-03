@@ -28,9 +28,10 @@ namespace trabajo_practico_banco
             try
             {
                 CN_Usuario servicio = new CN_Usuario();
+
                 if (servicio.IniciarSesion(usuario, clave))
                 {
-                    FormInicio formulario = new FormInicio();
+                    FormInicio formulario = new FormInicio(usuario);
                     formulario.FormClosed += delegate { Close(); };
                     formulario.Show();
                     Hide();
