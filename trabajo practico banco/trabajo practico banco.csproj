@@ -9,6 +9,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>trabajo_practico_banco</RootNamespace>
     <AssemblyName>trabajo practico banco</AssemblyName>
+    <AppConfig>App.config</AppConfig>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <TargetFrameworkProfile />
@@ -44,11 +45,6 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
-  </ItemGroup>
-  <ItemGroup>
-    <Reference Include="MySql.Data">
-      <HintPath>..\packages\MySql.Data.6.9.12\lib\net45\MySql.Data.dll</HintPath>
-    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Form1.cs">
@@ -96,10 +92,17 @@
       <Project>{EA68128C-5EB0-40BB-AD0A-E57512E14A2A}</Project>
       <Name>capanegocio</Name>
     </ProjectReference>
+    <ProjectReference Include="..\capaentidad\capaentidad.csproj">
+      <Project>{EC41B582-BCE6-4333-9842-EA9CD14262DD}</Project>
+      <Name>capaentidad</Name>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
     <None Include="packages.config" />
+    <None Include="..\sql-presupuesto.sql">
+      <Link>sql-presupuesto.sql</Link>
+    </None>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

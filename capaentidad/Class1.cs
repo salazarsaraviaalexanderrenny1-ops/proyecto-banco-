@@ -17,4 +17,22 @@ namespace trabajo_practico_banco.CapaEntidad
         public decimal Monto { get; set; }
         public DateTime Fecha { get; set; }
     }
+
+    public class PresupuestoPeriodo
+    {
+        public int Id { get; set; }
+        public string Usuario { get; set; }
+        public DateTime Desde { get; set; }
+        public DateTime Hasta { get; set; }
+        public decimal MontoTotal { get; set; }
+    }
+
+    public class GastoPresupuesto
+    {
+        public int Id { get; set; }
+        public int PeriodoId { get; set; }
+        public string Descripcion { get; set; }
+        public decimal Monto { get; set; }
+        public DateTime Fecha { get; set; }
+    }
 }

@@ -58,4 +58,58 @@ namespace trabajo_practico_banco.CapaNegocio
             return datos.ObtenerSaldo(usuario);
         }
     }
+
+    public class CN_Presupuesto
+    {
+        private readonly CD_Presupuesto datos = new CD_Presupuesto();
+
+        public PresupuestoPeriodo ObtenerPeriodo(string usuario)
+        {
+            if (string.IsNullOrWhiteSpace(usuario))
+                throw new ArgumentException("Usuario requerido.");
+
+            return datos.ObtenerPeriodo(usuario.Trim());
+        }
+
+        public int GuardarPeriodo(string usuario, DateTime desde, DateTime hasta, decimal montoTotal)
+        {
+            if (string.IsNullOrWhiteSpace(usuario))
+                throw new ArgumentException("Usuario requerido.");
+
+            if (hasta.Date < desde.Date)
+                throw new ArgumentException("La fecha final debe ser posterior a la inicial.");
+
+            if (montoTotal <= 0)
+                throw new ArgumentException("El presupuesto debe ser mayor que cero.");
+
+            return datos.GuardarPeriodo(usuario.Trim(), desde.Date, hasta.Date, montoTotal);
+        }
+
+        public List<GastoPresupuesto> ListarGastos(int periodoId)
+        {
+            return datos.ListarGastos(periodoId);
+        }
+
+        public void RegistrarGasto(int periodoId, string descripcion, decimal monto)
+        {
+            if (periodoId <= 0)
+                throw new ArgumentException("Primero guarda el presupuesto.");
+
+            if (string.IsNullOrWhiteSpace(descripcion))
+                throw new ArgumentException("Escribe una descripción del gasto.");
+
+            if (monto <= 0)
+                throw new ArgumentException("El gasto debe ser mayor que cero.");
+
+            datos.RegistrarGasto(periodoId, descripcion.Trim(), monto, DateTime.Now);
+        }
+
+        public void EliminarGasto(int id)
+        {
+            if (id <= 0)
+                throw new ArgumentException("Gasto no válido.");
+
+            datos.EliminarGasto(id);
+        }
+    }
 }

@@ -1,4 +1,5 @@
 using System;
+using System.ComponentModel;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
@@ -11,6 +12,8 @@ namespace trabajo_practico_banco
     {
         private readonly string usuario;
         private readonly CN_Movimiento movimientosServicio = new CN_Movimiento();
+        private readonly CN_Presupuesto presupuestoServicio = new CN_Presupuesto();
+        private int periodoPresupuestoId;
         private ComboBox cmbTipo;
         private ComboBox cmbCategoria;
         private TextBox txtDescripcion;
@@ -18,133 +21,29 @@ namespace trabajo_practico_banco
         private DataGridView dgvMovimientos;
         private Label lblSaldo;
         private Label lblResumen;
+        private DateTimePicker dtpDesde;
+        private DateTimePicker dtpHasta;
+        private NumericUpDown nudPresupuesto;
+        private TextBox txtGastoDescripcion;
+        private NumericUpDown nudGasto;
+        private DataGridView dgvGastos;
+        private Label lblResumenPresupuesto;
+
+        public FormInicio() : this(string.Empty)
+        {
+        }
 
         public FormInicio(string usuario)
         {
             this.usuario = usuario;
             InitializeComponent();
-            CrearInterfaz();
+            lblBienvenida.Text = "Hola, " + usuario;
             Load += FormInicio_Load;
         }
 
-        private void CrearInterfaz()
+        private void BtnActualizar_Click(object sender, EventArgs e)
         {
-            Text = "Control de ingresos y gastos";
-            StartPosition = FormStartPosition.CenterScreen;
-            ClientSize = new Size(900, 610);
-            MinimumSize = new Size(760, 540);
-
-            Label bienvenida = new Label();
-            bienvenida.Text = "Hola, " + usuario;
-            bienvenida.Font = new Font("Segoe UI", 15, FontStyle.Bold);
-            bienvenida.Location = new Point(20, 15);
-            bienvenida.Size = new Size(370, 34);
-            Controls.Add(bienvenida);
-
-            lblSaldo = new Label();
-            lblSaldo.Text = "Saldo disponible: Bs. 0.00";
-            lblSaldo.Font = new Font("Segoe UI", 13, FontStyle.Bold);
-            lblSaldo.TextAlign = ContentAlignment.MiddleRight;
-            lblSaldo.Location = new Point(430, 15);
-            lblSaldo.Size = new Size(445, 34);
-            Controls.Add(lblSaldo);
-
-            TabControl pestanas = new TabControl();
-            pestanas.Location = new Point(20, 60);
-            pestanas.Size = new Size(855, 520);
-            Controls.Add(pestanas);
-
-            TabPage tabRegistro = new TabPage("Registrar ingreso o gasto");
-            TabPage tabHistorial = new TabPage("Movimientos");
-            pestanas.TabPages.Add(tabRegistro);
-            pestanas.TabPages.Add(tabHistorial);
-
-            AgregarEtiqueta(tabRegistro, "Tipo:", 28, 30);
-            cmbTipo = new ComboBox();
-            cmbTipo.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbTipo.Items.AddRange(new object[] { "Ingreso", "Gasto" });
-            cmbTipo.SelectedIndex = 0;
-            cmbTipo.Location = new Point(210, 26);
-            cmbTipo.Size = new Size(250, 28);
-            cmbTipo.SelectedIndexChanged += CmbTipo_SelectedIndexChanged;
-            tabRegistro.Controls.Add(cmbTipo);
-
-            AgregarEtiqueta(tabRegistro, "Categoría:", 28, 78);
-            cmbCategoria = new ComboBox();
-            cmbCategoria.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbCategoria.Location = new Point(210, 74);
-            cmbCategoria.Size = new Size(250, 28);
-            tabRegistro.Controls.Add(cmbCategoria);
-            CargarCategorias();
-
-            AgregarEtiqueta(tabRegistro, "Descripción (opcional):", 28, 126);
-            txtDescripcion = new TextBox();
-            txtDescripcion.MaxLength = 255;
-            txtDescripcion.Location = new Point(210, 122);
-            txtDescripcion.Size = new Size(420, 27);
-            tabRegistro.Controls.Add(txtDescripcion);
-
-            AgregarEtiqueta(tabRegistro, "Monto (Bs.):", 28, 174);
-            nudMonto = new NumericUpDown();
-            nudMonto.DecimalPlaces = 2;
-            nudMonto.Maximum = 9999999999m;
-            nudMonto.ThousandsSeparator = true;
-            nudMonto.Location = new Point(210, 170);
-            nudMonto.Size = new Size(250, 27);
-            tabRegistro.Controls.Add(nudMonto);
-
-            Button btnGuardar = new Button();
-            btnGuardar.Text = "Guardar movimiento";
-            btnGuardar.Location = new Point(210, 220);
-            btnGuardar.Size = new Size(180, 38);
-            btnGuardar.Click += BtnGuardar_Click;
-            tabRegistro.Controls.Add(btnGuardar);
-
-            lblResumen = new Label();
-            lblResumen.Text = "Ingresos: Bs. 0.00     Gastos: Bs. 0.00";
-            lblResumen.Font = new Font("Segoe UI", 11, FontStyle.Bold);
-            lblResumen.Location = new Point(22, 18);
-            lblResumen.Size = new Size(600, 30);
-            tabHistorial.Controls.Add(lblResumen);
-
-            Button btnActualizar = new Button();
-            btnActualizar.Text = "Actualizar";
-            btnActualizar.Location = new Point(700, 15);
-            btnActualizar.Size = new Size(120, 32);
-            btnActualizar.Click += delegate { CargarMovimientos(); };
-            tabHistorial.Controls.Add(btnActualizar);
-
-            dgvMovimientos = new DataGridView();
-            dgvMovimientos.Location = new Point(15, 58);
-            dgvMovimientos.Size = new Size(805, 410);
-            dgvMovimientos.ReadOnly = true;
-            dgvMovimientos.AllowUserToAddRows = false;
-            dgvMovimientos.AllowUserToDeleteRows = false;
-            dgvMovimientos.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvMovimientos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvMovimientos.RowHeadersVisible = false;
-            dgvMovimientos.Columns.Add("id", "N.º");
-            dgvMovimientos.Columns.Add("tipo", "Tipo");
-            dgvMovimientos.Columns.Add("categoria", "Categoría");
-            dgvMovimientos.Columns.Add("descripcion", "Descripción");
-            dgvMovimientos.Columns.Add("monto", "Monto (Bs.)");
-            dgvMovimientos.Columns.Add("fecha", "Fecha");
-            dgvMovimientos.Columns[0].FillWeight = 35;
-            dgvMovimientos.Columns[1].FillWeight = 65;
-            dgvMovimientos.Columns[2].FillWeight = 90;
-            dgvMovimientos.Columns[3].FillWeight = 130;
-            dgvMovimientos.Columns[4].FillWeight = 80;
-            dgvMovimientos.Columns[5].FillWeight = 95;
-            tabHistorial.Controls.Add(dgvMovimientos);
-        }
-
-        private static void AgregarEtiqueta(Control contenedor, string texto, int x, int y)
-        {
-            Label etiqueta = new Label();
-            etiqueta.Text = texto;
-            etiqueta.Location = new Point(x, y + 4);
-            etiqueta.Size = new Size(175, 24);
-            contenedor.Controls.Add(etiqueta);
+            CargarMovimientos();
         }
 
         private void CmbTipo_SelectedIndexChanged(object sender, EventArgs e)
@@ -169,6 +68,9 @@ namespace trabajo_practico_banco
 
         private void FormInicio_Load(object sender, EventArgs e)
         {
+            if (DesignMode || LicenseManager.UsageMode == LicenseUsageMode.Designtime)
+                return;
+
             try
             {
                 CargarMovimientos();
@@ -178,6 +80,112 @@ namespace trabajo_practico_banco
                 MessageBox.Show("No se pudo cargar el historial. Revisa la base de datos.\r\n\r\n" + ex.Message,
                     "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+
+            try
+            {
+                CargarPresupuesto();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudo cargar el presupuesto. Revisa la base de datos.\r\n\r\n" + ex.Message,
+                    "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void CargarPresupuesto()
+        {
+            PresupuestoPeriodo periodo = presupuestoServicio.ObtenerPeriodo(usuario);
+            if (periodo != null)
+            {
+                periodoPresupuestoId = periodo.Id;
+                dtpDesde.Value = periodo.Desde;
+                dtpHasta.Value = periodo.Hasta;
+                nudPresupuesto.Value = Math.Min(nudPresupuesto.Maximum, periodo.MontoTotal);
+            }
+
+            CargarGastosPresupuesto();
+        }
+
+        private void BtnGuardarPresupuesto_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                periodoPresupuestoId = presupuestoServicio.GuardarPeriodo(
+                    usuario, dtpDesde.Value.Date, dtpHasta.Value.Date, nudPresupuesto.Value);
+                CargarGastosPresupuesto();
+                MessageBox.Show("Presupuesto guardado.", "Guardado",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "No se pudo guardar",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void BtnRegistrarGasto_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                presupuestoServicio.RegistrarGasto(
+                    periodoPresupuestoId, txtGastoDescripcion.Text, nudGasto.Value);
+                txtGastoDescripcion.Clear();
+                nudGasto.Value = 0;
+                CargarGastosPresupuesto();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "No se pudo registrar el gasto",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void BtnEliminarGasto_Click(object sender, EventArgs e)
+        {
+            if (dgvGastos.CurrentRow == null)
+            {
+                MessageBox.Show("Selecciona un gasto de la lista.", "Dato requerido",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            int id = Convert.ToInt32(dgvGastos.CurrentRow.Cells["gastoId"].Value);
+            if (MessageBox.Show("¿Eliminar el gasto seleccionado?", "Confirmar",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+                return;
+
+            try
+            {
+                presupuestoServicio.EliminarGasto(id);
+                CargarGastosPresupuesto();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "No se pudo eliminar",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void CargarGastosPresupuesto()
+        {
+            List<GastoPresupuesto> gastos = presupuestoServicio.ListarGastos(periodoPresupuestoId);
+            decimal gastado = 0;
+
+            dgvGastos.Rows.Clear();
+            foreach (GastoPresupuesto gasto in gastos)
+            {
+                gastado += gasto.Monto;
+                dgvGastos.Rows.Add(
+                    gasto.Id,
+                    gasto.Descripcion,
+                    gasto.Monto.ToString("N2"),
+                    gasto.Fecha.ToString("dd/MM/yyyy HH:mm"));
+            }
+
+            decimal disponible = nudPresupuesto.Value - gastado;
+            lblResumenPresupuesto.Text = "Presupuesto: Bs. " + nudPresupuesto.Value.ToString("N2")
+                + "     Gastado: Bs. " + gastado.ToString("N2")
+                + "     Disponible: Bs. " + disponible.ToString("N2");
         }
 
         private void BtnGuardar_Click(object sender, EventArgs e)
