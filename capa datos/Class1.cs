@@ -23,23 +23,32 @@ namespace trabajo_practico_banco.CapaDatos
 
     public class CD_Usuario
     {
-        public bool IniciarSesion(Usuario usuario)
+        public Usuario BuscarUsuario(Usuario usuario)
         {
-            const string sql = "SELECT COUNT(*) FROM usuarios WHERE name = @name AND pass = @pass";
+            const string sql = "SELECT name FROM usuarios WHERE name = @name AND pass = @pass LIMIT 1";
 
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
-            using (MySqlCommand comando = new MySqlCommand(sql, conexion))
             {
-                comando.Parameters.AddWithValue("@name", usuario.Nombre);
-                comando.Parameters.AddWithValue("@pass", usuario.Clave);
                 conexion.Open();
 
-                object resultado = comando.ExecuteScalar();
-                if (resultado == null || resultado == DBNull.Value)
-                    return false;
+                using (MySqlCommand comando = new MySqlCommand(sql, conexion))
+                {
+                    comando.Parameters.AddWithValue("@name", usuario.Nombre);
+                    comando.Parameters.AddWithValue("@pass", usuario.Clave);
 
-                return Convert.ToInt32(resultado) == 1;
+                    using (MySqlDataReader lector = comando.ExecuteReader())
+                    {
+                        if (lector.Read())
+                        {
+                            Usuario usuarioEncontrado = new Usuario();
+                            usuarioEncontrado.Nombre = Convert.ToString(lector["name"]);
+                            return usuarioEncontrado;
+                        }
+                    }
+                }
             }
+
+            return null;
         }
     }
 
@@ -334,3 +343,4 @@ namespace trabajo_practico_banco.CapaDatos
         }
     }
 }
+

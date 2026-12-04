@@ -20,7 +20,8 @@ namespace trabajo_practico_banco.CapaNegocio
                 Clave = clave
             };
 
-            return datos.IniciarSesion(usuario);
+            Usuario usuarioEncontrado = datos.BuscarUsuario(usuario);
+            return usuarioEncontrado != null;
         }
     }
 
@@ -113,3 +114,4 @@ namespace trabajo_practico_banco.CapaNegocio
         }
     }
 }
+
