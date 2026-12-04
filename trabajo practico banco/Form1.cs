@@ -11,19 +11,19 @@ namespace trabajo_practico_banco
             InitializeComponent();
         }
 
-        private void BtnIngresar_Click(object sender, EventArgs e)
+        private void BotonIngresar_Click(object sender, EventArgs e)
         {
-            string usuario = txtUsuario.Text.Trim();
-            string clave = txtClave.Text;
+            string usuario = cuadroTextoUsuario.Text.Trim();
+            string clave = cuadroTextoClave.Text;
 
             if (usuario.Length == 0 || clave.Length == 0)
             {
-                lblEstado.Text = "Escribe tu usuario y contraseña.";
+                etiquetaEstado.Text = "Escribe tu usuario y contraseña.";
                 return;
             }
 
-            btnIngresar.Enabled = false;
-            lblEstado.Text = "Verificando...";
+            botonIngresar.Enabled = false;
+            etiquetaEstado.Text = "Verificando...";
 
             try
             {
@@ -38,21 +38,22 @@ namespace trabajo_practico_banco
                 }
                 else
                 {
-                    lblEstado.Text = "Usuario o contraseña incorrectos.";
-                    txtClave.Clear();
-                    txtClave.Focus();
+                    etiquetaEstado.Text = "Usuario o contraseña incorrectos.";
+                    cuadroTextoClave.Clear();
+                    cuadroTextoClave.Focus();
                 }
             }
             catch (Exception ex)
             {
-                lblEstado.Text = "No se pudo comprobar el acceso.";
+                etiquetaEstado.Text = "No se pudo comprobar el acceso.";
                 MessageBox.Show("Revisa la conexión con MySQL.\r\n\r\n" + ex.Message,
                     "Error de conexión", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally
             {
-                btnIngresar.Enabled = true;
+                botonIngresar.Enabled = true;
             }
         }
     }
 }
+

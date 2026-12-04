@@ -3,13 +3,13 @@ namespace trabajo_practico_banco
     partial class Form1
     {
         private System.ComponentModel.IContainer components = null;
-        private System.Windows.Forms.Label lblTitulo;
-        private System.Windows.Forms.Label lblUsuario;
-        private System.Windows.Forms.TextBox txtUsuario;
-        private System.Windows.Forms.Label lblClave;
-        private System.Windows.Forms.TextBox txtClave;
-        private System.Windows.Forms.Button btnIngresar;
-        private System.Windows.Forms.Label lblEstado;
+        private System.Windows.Forms.Label etiquetaTitulo;
+        private System.Windows.Forms.Label etiquetaUsuario;
+        private System.Windows.Forms.TextBox cuadroTextoUsuario;
+        private System.Windows.Forms.Label etiquetaClave;
+        private System.Windows.Forms.TextBox cuadroTextoClave;
+        private System.Windows.Forms.Button botonIngresar;
+        private System.Windows.Forms.Label etiquetaEstado;
 
         protected override void Dispose(bool disposing)
         {
@@ -22,90 +22,90 @@ namespace trabajo_practico_banco
 
         private void InitializeComponent()
         {
-            this.lblTitulo = new System.Windows.Forms.Label();
-            this.lblUsuario = new System.Windows.Forms.Label();
-            this.txtUsuario = new System.Windows.Forms.TextBox();
-            this.lblClave = new System.Windows.Forms.Label();
-            this.txtClave = new System.Windows.Forms.TextBox();
-            this.btnIngresar = new System.Windows.Forms.Button();
-            this.lblEstado = new System.Windows.Forms.Label();
+            this.etiquetaTitulo = new System.Windows.Forms.Label();
+            this.etiquetaUsuario = new System.Windows.Forms.Label();
+            this.cuadroTextoUsuario = new System.Windows.Forms.TextBox();
+            this.etiquetaClave = new System.Windows.Forms.Label();
+            this.cuadroTextoClave = new System.Windows.Forms.TextBox();
+            this.botonIngresar = new System.Windows.Forms.Button();
+            this.etiquetaEstado = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
-            // lblTitulo
+            // etiquetaTitulo
             // 
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblTitulo.Location = new System.Drawing.Point(105, 25);
-            this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(166, 32);
-            this.lblTitulo.TabIndex = 0;
-            this.lblTitulo.Text = "Iniciar sesión";
+            this.etiquetaTitulo.AutoSize = true;
+            this.etiquetaTitulo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
+            this.etiquetaTitulo.Location = new System.Drawing.Point(105, 25);
+            this.etiquetaTitulo.Name = "etiquetaTitulo";
+            this.etiquetaTitulo.Size = new System.Drawing.Size(166, 32);
+            this.etiquetaTitulo.TabIndex = 0;
+            this.etiquetaTitulo.Text = "Iniciar sesión";
             // 
-            // lblUsuario
+            // etiquetaUsuario
             // 
-            this.lblUsuario.AutoSize = true;
-            this.lblUsuario.Location = new System.Drawing.Point(45, 88);
-            this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(43, 13);
-            this.lblUsuario.TabIndex = 1;
-            this.lblUsuario.Text = "Usuario";
+            this.etiquetaUsuario.AutoSize = true;
+            this.etiquetaUsuario.Location = new System.Drawing.Point(45, 88);
+            this.etiquetaUsuario.Name = "etiquetaUsuario";
+            this.etiquetaUsuario.Size = new System.Drawing.Size(43, 13);
+            this.etiquetaUsuario.TabIndex = 1;
+            this.etiquetaUsuario.Text = "Usuario";
             // 
-            // txtUsuario
+            // cuadroTextoUsuario
             // 
-            this.txtUsuario.Location = new System.Drawing.Point(45, 110);
-            this.txtUsuario.Name = "txtUsuario";
-            this.txtUsuario.Size = new System.Drawing.Size(290, 20);
-            this.txtUsuario.TabIndex = 2;
+            this.cuadroTextoUsuario.Location = new System.Drawing.Point(45, 110);
+            this.cuadroTextoUsuario.Name = "cuadroTextoUsuario";
+            this.cuadroTextoUsuario.Size = new System.Drawing.Size(290, 20);
+            this.cuadroTextoUsuario.TabIndex = 2;
             // 
-            // lblClave
+            // etiquetaClave
             // 
-            this.lblClave.AutoSize = true;
-            this.lblClave.Location = new System.Drawing.Point(45, 148);
-            this.lblClave.Name = "lblClave";
-            this.lblClave.Size = new System.Drawing.Size(61, 13);
-            this.lblClave.TabIndex = 3;
-            this.lblClave.Text = "Contraseña";
+            this.etiquetaClave.AutoSize = true;
+            this.etiquetaClave.Location = new System.Drawing.Point(45, 148);
+            this.etiquetaClave.Name = "etiquetaClave";
+            this.etiquetaClave.Size = new System.Drawing.Size(61, 13);
+            this.etiquetaClave.TabIndex = 3;
+            this.etiquetaClave.Text = "Contraseña";
             // 
-            // txtClave
+            // cuadroTextoClave
             // 
-            this.txtClave.Location = new System.Drawing.Point(45, 170);
-            this.txtClave.Name = "txtClave";
-            this.txtClave.Size = new System.Drawing.Size(290, 20);
-            this.txtClave.TabIndex = 4;
-            this.txtClave.UseSystemPasswordChar = true;
+            this.cuadroTextoClave.Location = new System.Drawing.Point(45, 170);
+            this.cuadroTextoClave.Name = "cuadroTextoClave";
+            this.cuadroTextoClave.Size = new System.Drawing.Size(290, 20);
+            this.cuadroTextoClave.TabIndex = 4;
+            this.cuadroTextoClave.UseSystemPasswordChar = true;
             // 
-            // btnIngresar
+            // botonIngresar
             // 
-            this.btnIngresar.Location = new System.Drawing.Point(125, 210);
-            this.btnIngresar.Name = "btnIngresar";
-            this.btnIngresar.Size = new System.Drawing.Size(130, 32);
-            this.btnIngresar.TabIndex = 5;
-            this.btnIngresar.Text = "Ingresar";
-            this.btnIngresar.UseVisualStyleBackColor = true;
-            this.btnIngresar.Click += new System.EventHandler(this.BtnIngresar_Click);
+            this.botonIngresar.Location = new System.Drawing.Point(125, 210);
+            this.botonIngresar.Name = "botonIngresar";
+            this.botonIngresar.Size = new System.Drawing.Size(130, 32);
+            this.botonIngresar.TabIndex = 5;
+            this.botonIngresar.Text = "Ingresar";
+            this.botonIngresar.UseVisualStyleBackColor = true;
+            this.botonIngresar.Click += new System.EventHandler(this.BotonIngresar_Click);
             // 
-            // lblEstado
+            // etiquetaEstado
             // 
-            this.lblEstado.AutoSize = true;
-            this.lblEstado.ForeColor = System.Drawing.Color.Firebrick;
-            this.lblEstado.Location = new System.Drawing.Point(45, 250);
-            this.lblEstado.Name = "lblEstado";
-            this.lblEstado.Size = new System.Drawing.Size(0, 13);
-            this.lblEstado.TabIndex = 6;
+            this.etiquetaEstado.AutoSize = true;
+            this.etiquetaEstado.ForeColor = System.Drawing.Color.Firebrick;
+            this.etiquetaEstado.Location = new System.Drawing.Point(45, 250);
+            this.etiquetaEstado.Name = "etiquetaEstado";
+            this.etiquetaEstado.Size = new System.Drawing.Size(0, 13);
+            this.etiquetaEstado.TabIndex = 6;
             // 
             // Form1
             // 
-            this.AcceptButton = this.btnIngresar;
+            this.AcceptButton = this.botonIngresar;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(380, 280);
-            this.Controls.Add(this.lblEstado);
-            this.Controls.Add(this.btnIngresar);
-            this.Controls.Add(this.txtClave);
-            this.Controls.Add(this.lblClave);
-            this.Controls.Add(this.txtUsuario);
-            this.Controls.Add(this.lblUsuario);
-            this.Controls.Add(this.lblTitulo);
+            this.Controls.Add(this.etiquetaEstado);
+            this.Controls.Add(this.botonIngresar);
+            this.Controls.Add(this.cuadroTextoClave);
+            this.Controls.Add(this.etiquetaClave);
+            this.Controls.Add(this.cuadroTextoUsuario);
+            this.Controls.Add(this.etiquetaUsuario);
+            this.Controls.Add(this.etiquetaTitulo);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.MaximizeBox = false;
             this.Name = "Form1";
@@ -118,3 +118,4 @@ namespace trabajo_practico_banco
         #endregion
     }
 }
+

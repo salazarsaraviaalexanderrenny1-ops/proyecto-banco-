@@ -3,36 +3,36 @@ namespace trabajo_practico_banco
     partial class FormInicio
     {
         private System.ComponentModel.IContainer components = null;
-        private System.Windows.Forms.Label lblBienvenida;
-        private System.Windows.Forms.TabControl pestanas;
-        private System.Windows.Forms.TabPage tabRegistro;
-        private System.Windows.Forms.TabPage tabHistorial;
-        private System.Windows.Forms.TabPage tabPresupuesto;
-        private System.Windows.Forms.Label lblTipo;
-        private System.Windows.Forms.Label lblCategoria;
-        private System.Windows.Forms.Label lblDescripcion;
-        private System.Windows.Forms.Label lblMonto;
-        private System.Windows.Forms.Button btnGuardar;
-        private System.Windows.Forms.Button btnActualizar;
+        private System.Windows.Forms.Label etiquetaBienvenida;
+        private System.Windows.Forms.TabControl controlPestanas;
+        private System.Windows.Forms.TabPage pestanaRegistro;
+        private System.Windows.Forms.TabPage pestanaHistorial;
+        private System.Windows.Forms.TabPage pestanaPresupuesto;
+        private System.Windows.Forms.Label etiquetaTipo;
+        private System.Windows.Forms.Label etiquetaCategoria;
+        private System.Windows.Forms.Label etiquetaDescripcion;
+        private System.Windows.Forms.Label etiquetaMonto;
+        private System.Windows.Forms.Button botonGuardarMovimiento;
+        private System.Windows.Forms.Button botonActualizar;
         private System.Windows.Forms.GroupBox grupoPeriodo;
-        private System.Windows.Forms.Label lblDesde;
-        private System.Windows.Forms.Label lblHasta;
-        private System.Windows.Forms.Label lblMontoTotal;
-        private System.Windows.Forms.Button btnGuardarPresupuesto;
-        private System.Windows.Forms.Label lblGastoDescripcion;
-        private System.Windows.Forms.Label lblGastoMonto;
-        private System.Windows.Forms.Button btnRegistrarGasto;
-        private System.Windows.Forms.Button btnEliminarGasto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoId;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoTipo;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoCategoria;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoDescripcion;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoMonto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colMovimientoFecha;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colGastoId;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colGastoDescripcion;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colGastoMonto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colGastoFecha;
+        private System.Windows.Forms.Label etiquetaDesde;
+        private System.Windows.Forms.Label etiquetaHasta;
+        private System.Windows.Forms.Label etiquetaMontoTotal;
+        private System.Windows.Forms.Button botonGuardarPresupuesto;
+        private System.Windows.Forms.Label etiquetaGastoDescripcion;
+        private System.Windows.Forms.Label etiquetaGastoMonto;
+        private System.Windows.Forms.Button botonRegistrarGasto;
+        private System.Windows.Forms.Button botonEliminarGasto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoIdentificador;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoTipo;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoCategoria;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoDescripcion;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoMonto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaMovimientoFecha;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaGastoIdentificador;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaGastoDescripcion;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaGastoMonto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn columnaGastoFecha;
 
         protected override void Dispose(bool disposing)
         {
@@ -46,289 +46,289 @@ namespace trabajo_practico_banco
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.lblBienvenida = new System.Windows.Forms.Label();
-            this.lblSaldo = new System.Windows.Forms.Label();
-            this.pestanas = new System.Windows.Forms.TabControl();
-            this.tabRegistro = new System.Windows.Forms.TabPage();
-            this.tabHistorial = new System.Windows.Forms.TabPage();
-            this.tabPresupuesto = new System.Windows.Forms.TabPage();
-            this.lblTipo = new System.Windows.Forms.Label();
-            this.cmbTipo = new System.Windows.Forms.ComboBox();
-            this.lblCategoria = new System.Windows.Forms.Label();
-            this.cmbCategoria = new System.Windows.Forms.ComboBox();
-            this.lblDescripcion = new System.Windows.Forms.Label();
-            this.txtDescripcion = new System.Windows.Forms.TextBox();
-            this.lblMonto = new System.Windows.Forms.Label();
-            this.nudMonto = new System.Windows.Forms.NumericUpDown();
-            this.btnGuardar = new System.Windows.Forms.Button();
-            this.lblResumen = new System.Windows.Forms.Label();
-            this.btnActualizar = new System.Windows.Forms.Button();
-            this.dgvMovimientos = new System.Windows.Forms.DataGridView();
-            this.colMovimientoId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colMovimientoTipo = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colMovimientoCategoria = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colMovimientoDescripcion = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colMovimientoMonto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colMovimientoFecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.etiquetaBienvenida = new System.Windows.Forms.Label();
+            this.etiquetaSaldo = new System.Windows.Forms.Label();
+            this.controlPestanas = new System.Windows.Forms.TabControl();
+            this.pestanaRegistro = new System.Windows.Forms.TabPage();
+            this.pestanaHistorial = new System.Windows.Forms.TabPage();
+            this.pestanaPresupuesto = new System.Windows.Forms.TabPage();
+            this.etiquetaTipo = new System.Windows.Forms.Label();
+            this.listaTipo = new System.Windows.Forms.ComboBox();
+            this.etiquetaCategoria = new System.Windows.Forms.Label();
+            this.listaCategoria = new System.Windows.Forms.ComboBox();
+            this.etiquetaDescripcion = new System.Windows.Forms.Label();
+            this.cuadroTextoDescripcion = new System.Windows.Forms.TextBox();
+            this.etiquetaMonto = new System.Windows.Forms.Label();
+            this.selectorNumericoMonto = new System.Windows.Forms.NumericUpDown();
+            this.botonGuardarMovimiento = new System.Windows.Forms.Button();
+            this.etiquetaResumen = new System.Windows.Forms.Label();
+            this.botonActualizar = new System.Windows.Forms.Button();
+            this.tablaMovimientos = new System.Windows.Forms.DataGridView();
+            this.columnaMovimientoIdentificador = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaMovimientoTipo = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaMovimientoCategoria = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaMovimientoDescripcion = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaMovimientoMonto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaMovimientoFecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.grupoPeriodo = new System.Windows.Forms.GroupBox();
-            this.lblDesde = new System.Windows.Forms.Label();
-            this.dtpDesde = new System.Windows.Forms.DateTimePicker();
-            this.lblHasta = new System.Windows.Forms.Label();
-            this.dtpHasta = new System.Windows.Forms.DateTimePicker();
-            this.lblMontoTotal = new System.Windows.Forms.Label();
-            this.nudPresupuesto = new System.Windows.Forms.NumericUpDown();
-            this.btnGuardarPresupuesto = new System.Windows.Forms.Button();
-            this.lblGastoDescripcion = new System.Windows.Forms.Label();
-            this.txtGastoDescripcion = new System.Windows.Forms.TextBox();
-            this.lblGastoMonto = new System.Windows.Forms.Label();
-            this.nudGasto = new System.Windows.Forms.NumericUpDown();
-            this.btnRegistrarGasto = new System.Windows.Forms.Button();
-            this.dgvGastos = new System.Windows.Forms.DataGridView();
-            this.colGastoId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colGastoDescripcion = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colGastoMonto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colGastoFecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btnEliminarGasto = new System.Windows.Forms.Button();
-            this.lblResumenPresupuesto = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.nudMonto)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvMovimientos)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPresupuesto)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGasto)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvGastos)).BeginInit();
-            this.pestanas.SuspendLayout();
-            this.tabRegistro.SuspendLayout();
-            this.tabHistorial.SuspendLayout();
-            this.tabPresupuesto.SuspendLayout();
+            this.etiquetaDesde = new System.Windows.Forms.Label();
+            this.selectorFechaDesde = new System.Windows.Forms.DateTimePicker();
+            this.etiquetaHasta = new System.Windows.Forms.Label();
+            this.selectorFechaHasta = new System.Windows.Forms.DateTimePicker();
+            this.etiquetaMontoTotal = new System.Windows.Forms.Label();
+            this.selectorNumericoPresupuesto = new System.Windows.Forms.NumericUpDown();
+            this.botonGuardarPresupuesto = new System.Windows.Forms.Button();
+            this.etiquetaGastoDescripcion = new System.Windows.Forms.Label();
+            this.cuadroTextoGastoDescripcion = new System.Windows.Forms.TextBox();
+            this.etiquetaGastoMonto = new System.Windows.Forms.Label();
+            this.selectorNumericoGasto = new System.Windows.Forms.NumericUpDown();
+            this.botonRegistrarGasto = new System.Windows.Forms.Button();
+            this.tablaGastos = new System.Windows.Forms.DataGridView();
+            this.columnaGastoIdentificador = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaGastoDescripcion = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaGastoMonto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.columnaGastoFecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.botonEliminarGasto = new System.Windows.Forms.Button();
+            this.etiquetaResumenPresupuesto = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoMonto)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tablaMovimientos)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoPresupuesto)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoGasto)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tablaGastos)).BeginInit();
+            this.controlPestanas.SuspendLayout();
+            this.pestanaRegistro.SuspendLayout();
+            this.pestanaHistorial.SuspendLayout();
+            this.pestanaPresupuesto.SuspendLayout();
             this.grupoPeriodo.SuspendLayout();
             this.SuspendLayout();
             //
-            // lblBienvenida
+            // etiquetaBienvenida
             //
-            this.lblBienvenida.AutoSize = false;
-            this.lblBienvenida.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold);
-            this.lblBienvenida.Location = new System.Drawing.Point(20, 15);
-            this.lblBienvenida.Name = "lblBienvenida";
-            this.lblBienvenida.Size = new System.Drawing.Size(370, 34);
-            this.lblBienvenida.TabIndex = 0;
-            this.lblBienvenida.Text = "Hola";
-            this.lblBienvenida.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.etiquetaBienvenida.AutoSize = false;
+            this.etiquetaBienvenida.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold);
+            this.etiquetaBienvenida.Location = new System.Drawing.Point(20, 15);
+            this.etiquetaBienvenida.Name = "etiquetaBienvenida";
+            this.etiquetaBienvenida.Size = new System.Drawing.Size(370, 34);
+            this.etiquetaBienvenida.TabIndex = 0;
+            this.etiquetaBienvenida.Text = "Hola";
+            this.etiquetaBienvenida.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             //
-            // lblSaldo
+            // etiquetaSaldo
             //
-            this.lblSaldo.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.lblSaldo.Location = new System.Drawing.Point(430, 15);
-            this.lblSaldo.Name = "lblSaldo";
-            this.lblSaldo.Size = new System.Drawing.Size(445, 34);
-            this.lblSaldo.TabIndex = 1;
-            this.lblSaldo.Text = "Saldo disponible: Bs. 0.00";
-            this.lblSaldo.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.etiquetaSaldo.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.etiquetaSaldo.Location = new System.Drawing.Point(430, 15);
+            this.etiquetaSaldo.Name = "etiquetaSaldo";
+            this.etiquetaSaldo.Size = new System.Drawing.Size(445, 34);
+            this.etiquetaSaldo.TabIndex = 1;
+            this.etiquetaSaldo.Text = "Saldo disponible: Bs. 0.00";
+            this.etiquetaSaldo.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             //
-            // pestanas
+            // controlPestanas
             //
-            this.pestanas.Controls.Add(this.tabRegistro);
-            this.pestanas.Controls.Add(this.tabHistorial);
-            this.pestanas.Controls.Add(this.tabPresupuesto);
-            this.pestanas.Location = new System.Drawing.Point(20, 60);
-            this.pestanas.Name = "pestanas";
-            this.pestanas.SelectedIndex = 0;
-            this.pestanas.Size = new System.Drawing.Size(855, 520);
-            this.pestanas.TabIndex = 2;
+            this.controlPestanas.Controls.Add(this.pestanaRegistro);
+            this.controlPestanas.Controls.Add(this.pestanaHistorial);
+            this.controlPestanas.Controls.Add(this.pestanaPresupuesto);
+            this.controlPestanas.Location = new System.Drawing.Point(20, 60);
+            this.controlPestanas.Name = "controlPestanas";
+            this.controlPestanas.SelectedIndex = 0;
+            this.controlPestanas.Size = new System.Drawing.Size(855, 520);
+            this.controlPestanas.TabIndex = 2;
             //
-            // tabRegistro
+            // pestanaRegistro
             //
-            this.tabRegistro.Controls.Add(this.lblTipo);
-            this.tabRegistro.Controls.Add(this.cmbTipo);
-            this.tabRegistro.Controls.Add(this.lblCategoria);
-            this.tabRegistro.Controls.Add(this.cmbCategoria);
-            this.tabRegistro.Controls.Add(this.lblDescripcion);
-            this.tabRegistro.Controls.Add(this.txtDescripcion);
-            this.tabRegistro.Controls.Add(this.lblMonto);
-            this.tabRegistro.Controls.Add(this.nudMonto);
-            this.tabRegistro.Controls.Add(this.btnGuardar);
-            this.tabRegistro.Location = new System.Drawing.Point(4, 22);
-            this.tabRegistro.Name = "tabRegistro";
-            this.tabRegistro.Padding = new System.Windows.Forms.Padding(3);
-            this.tabRegistro.Size = new System.Drawing.Size(847, 494);
-            this.tabRegistro.TabIndex = 0;
-            this.tabRegistro.Text = "Registrar ingreso o gasto";
-            this.tabRegistro.UseVisualStyleBackColor = true;
+            this.pestanaRegistro.Controls.Add(this.etiquetaTipo);
+            this.pestanaRegistro.Controls.Add(this.listaTipo);
+            this.pestanaRegistro.Controls.Add(this.etiquetaCategoria);
+            this.pestanaRegistro.Controls.Add(this.listaCategoria);
+            this.pestanaRegistro.Controls.Add(this.etiquetaDescripcion);
+            this.pestanaRegistro.Controls.Add(this.cuadroTextoDescripcion);
+            this.pestanaRegistro.Controls.Add(this.etiquetaMonto);
+            this.pestanaRegistro.Controls.Add(this.selectorNumericoMonto);
+            this.pestanaRegistro.Controls.Add(this.botonGuardarMovimiento);
+            this.pestanaRegistro.Location = new System.Drawing.Point(4, 22);
+            this.pestanaRegistro.Name = "pestanaRegistro";
+            this.pestanaRegistro.Padding = new System.Windows.Forms.Padding(3);
+            this.pestanaRegistro.Size = new System.Drawing.Size(847, 494);
+            this.pestanaRegistro.TabIndex = 0;
+            this.pestanaRegistro.Text = "Registrar ingreso o gasto";
+            this.pestanaRegistro.UseVisualStyleBackColor = true;
             //
-            // lblTipo
+            // etiquetaTipo
             //
-            this.lblTipo.Location = new System.Drawing.Point(28, 30);
-            this.lblTipo.Name = "lblTipo";
-            this.lblTipo.Size = new System.Drawing.Size(175, 24);
-            this.lblTipo.TabIndex = 0;
-            this.lblTipo.Text = "Tipo:";
+            this.etiquetaTipo.Location = new System.Drawing.Point(28, 30);
+            this.etiquetaTipo.Name = "etiquetaTipo";
+            this.etiquetaTipo.Size = new System.Drawing.Size(175, 24);
+            this.etiquetaTipo.TabIndex = 0;
+            this.etiquetaTipo.Text = "Tipo:";
             //
-            // cmbTipo
+            // listaTipo
             //
-            this.cmbTipo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbTipo.Items.AddRange(new object[] { "Ingreso", "Gasto" });
-            this.cmbTipo.Location = new System.Drawing.Point(210, 26);
-            this.cmbTipo.Name = "cmbTipo";
-            this.cmbTipo.Size = new System.Drawing.Size(250, 21);
-            this.cmbTipo.TabIndex = 1;
-            this.cmbTipo.SelectedIndex = 0;
-            this.cmbTipo.SelectedIndexChanged += new System.EventHandler(this.CmbTipo_SelectedIndexChanged);
+            this.listaTipo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.listaTipo.Items.AddRange(new object[] { "Ingreso", "Gasto" });
+            this.listaTipo.Location = new System.Drawing.Point(210, 26);
+            this.listaTipo.Name = "listaTipo";
+            this.listaTipo.Size = new System.Drawing.Size(250, 21);
+            this.listaTipo.TabIndex = 1;
+            this.listaTipo.SelectedIndex = 0;
+            this.listaTipo.SelectedIndexChanged += new System.EventHandler(this.ListaTipo_SelectedIndexChanged);
             //
-            // lblCategoria
+            // etiquetaCategoria
             //
-            this.lblCategoria.Location = new System.Drawing.Point(28, 78);
-            this.lblCategoria.Name = "lblCategoria";
-            this.lblCategoria.Size = new System.Drawing.Size(175, 24);
-            this.lblCategoria.TabIndex = 2;
-            this.lblCategoria.Text = "Categoría:";
+            this.etiquetaCategoria.Location = new System.Drawing.Point(28, 78);
+            this.etiquetaCategoria.Name = "etiquetaCategoria";
+            this.etiquetaCategoria.Size = new System.Drawing.Size(175, 24);
+            this.etiquetaCategoria.TabIndex = 2;
+            this.etiquetaCategoria.Text = "Categoría:";
             //
-            // cmbCategoria
+            // listaCategoria
             //
-            this.cmbCategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbCategoria.Items.AddRange(new object[] { "Sueldo", "Becas", "Ventas", "Otros" });
-            this.cmbCategoria.Location = new System.Drawing.Point(210, 74);
-            this.cmbCategoria.Name = "cmbCategoria";
-            this.cmbCategoria.Size = new System.Drawing.Size(250, 21);
-            this.cmbCategoria.TabIndex = 3;
-            this.cmbCategoria.SelectedIndex = 0;
+            this.listaCategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.listaCategoria.Items.AddRange(new object[] { "Sueldo", "Becas", "Ventas", "Otros" });
+            this.listaCategoria.Location = new System.Drawing.Point(210, 74);
+            this.listaCategoria.Name = "listaCategoria";
+            this.listaCategoria.Size = new System.Drawing.Size(250, 21);
+            this.listaCategoria.TabIndex = 3;
+            this.listaCategoria.SelectedIndex = 0;
             //
-            // lblDescripcion
+            // etiquetaDescripcion
             //
-            this.lblDescripcion.Location = new System.Drawing.Point(28, 126);
-            this.lblDescripcion.Name = "lblDescripcion";
-            this.lblDescripcion.Size = new System.Drawing.Size(175, 24);
-            this.lblDescripcion.TabIndex = 4;
-            this.lblDescripcion.Text = "Descripción (opcional):";
+            this.etiquetaDescripcion.Location = new System.Drawing.Point(28, 126);
+            this.etiquetaDescripcion.Name = "etiquetaDescripcion";
+            this.etiquetaDescripcion.Size = new System.Drawing.Size(175, 24);
+            this.etiquetaDescripcion.TabIndex = 4;
+            this.etiquetaDescripcion.Text = "Descripción (opcional):";
             //
-            // txtDescripcion
+            // cuadroTextoDescripcion
             //
-            this.txtDescripcion.Location = new System.Drawing.Point(210, 122);
-            this.txtDescripcion.MaxLength = 255;
-            this.txtDescripcion.Name = "txtDescripcion";
-            this.txtDescripcion.Size = new System.Drawing.Size(420, 20);
-            this.txtDescripcion.TabIndex = 5;
+            this.cuadroTextoDescripcion.Location = new System.Drawing.Point(210, 122);
+            this.cuadroTextoDescripcion.MaxLength = 255;
+            this.cuadroTextoDescripcion.Name = "cuadroTextoDescripcion";
+            this.cuadroTextoDescripcion.Size = new System.Drawing.Size(420, 20);
+            this.cuadroTextoDescripcion.TabIndex = 5;
             //
-            // lblMonto
+            // etiquetaMonto
             //
-            this.lblMonto.Location = new System.Drawing.Point(28, 174);
-            this.lblMonto.Name = "lblMonto";
-            this.lblMonto.Size = new System.Drawing.Size(175, 24);
-            this.lblMonto.TabIndex = 6;
-            this.lblMonto.Text = "Monto (Bs.):";
+            this.etiquetaMonto.Location = new System.Drawing.Point(28, 174);
+            this.etiquetaMonto.Name = "etiquetaMonto";
+            this.etiquetaMonto.Size = new System.Drawing.Size(175, 24);
+            this.etiquetaMonto.TabIndex = 6;
+            this.etiquetaMonto.Text = "Monto (Bs.):";
             //
-            // nudMonto
+            // selectorNumericoMonto
             //
-            this.nudMonto.DecimalPlaces = 2;
-            this.nudMonto.Location = new System.Drawing.Point(210, 170);
-            this.nudMonto.Maximum = 9999999999M;
-            this.nudMonto.Name = "nudMonto";
-            this.nudMonto.Size = new System.Drawing.Size(250, 20);
-            this.nudMonto.TabIndex = 7;
-            this.nudMonto.ThousandsSeparator = true;
+            this.selectorNumericoMonto.DecimalPlaces = 2;
+            this.selectorNumericoMonto.Location = new System.Drawing.Point(210, 170);
+            this.selectorNumericoMonto.Maximum = 9999999999M;
+            this.selectorNumericoMonto.Name = "selectorNumericoMonto";
+            this.selectorNumericoMonto.Size = new System.Drawing.Size(250, 20);
+            this.selectorNumericoMonto.TabIndex = 7;
+            this.selectorNumericoMonto.ThousandsSeparator = true;
             //
-            // btnGuardar
+            // botonGuardarMovimiento
             //
-            this.btnGuardar.Location = new System.Drawing.Point(210, 220);
-            this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Size = new System.Drawing.Size(180, 38);
-            this.btnGuardar.TabIndex = 8;
-            this.btnGuardar.Text = "Guardar movimiento";
-            this.btnGuardar.UseVisualStyleBackColor = true;
-            this.btnGuardar.Click += new System.EventHandler(this.BtnGuardar_Click);
+            this.botonGuardarMovimiento.Location = new System.Drawing.Point(210, 220);
+            this.botonGuardarMovimiento.Name = "botonGuardarMovimiento";
+            this.botonGuardarMovimiento.Size = new System.Drawing.Size(180, 38);
+            this.botonGuardarMovimiento.TabIndex = 8;
+            this.botonGuardarMovimiento.Text = "Guardar movimiento";
+            this.botonGuardarMovimiento.UseVisualStyleBackColor = true;
+            this.botonGuardarMovimiento.Click += new System.EventHandler(this.BotonGuardarMovimiento_Click);
             //
-            // tabHistorial
+            // pestanaHistorial
             //
-            this.tabHistorial.Controls.Add(this.lblResumen);
-            this.tabHistorial.Controls.Add(this.btnActualizar);
-            this.tabHistorial.Controls.Add(this.dgvMovimientos);
-            this.tabHistorial.Location = new System.Drawing.Point(4, 22);
-            this.tabHistorial.Name = "tabHistorial";
-            this.tabHistorial.Padding = new System.Windows.Forms.Padding(3);
-            this.tabHistorial.Size = new System.Drawing.Size(847, 494);
-            this.tabHistorial.TabIndex = 1;
-            this.tabHistorial.Text = "Movimientos";
-            this.tabHistorial.UseVisualStyleBackColor = true;
+            this.pestanaHistorial.Controls.Add(this.etiquetaResumen);
+            this.pestanaHistorial.Controls.Add(this.botonActualizar);
+            this.pestanaHistorial.Controls.Add(this.tablaMovimientos);
+            this.pestanaHistorial.Location = new System.Drawing.Point(4, 22);
+            this.pestanaHistorial.Name = "pestanaHistorial";
+            this.pestanaHistorial.Padding = new System.Windows.Forms.Padding(3);
+            this.pestanaHistorial.Size = new System.Drawing.Size(847, 494);
+            this.pestanaHistorial.TabIndex = 1;
+            this.pestanaHistorial.Text = "Movimientos";
+            this.pestanaHistorial.UseVisualStyleBackColor = true;
             //
-            // lblResumen
+            // etiquetaResumen
             //
-            this.lblResumen.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lblResumen.Location = new System.Drawing.Point(22, 18);
-            this.lblResumen.Name = "lblResumen";
-            this.lblResumen.Size = new System.Drawing.Size(600, 30);
-            this.lblResumen.TabIndex = 0;
-            this.lblResumen.Text = "Ingresos: Bs. 0.00     Gastos: Bs. 0.00";
+            this.etiquetaResumen.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.etiquetaResumen.Location = new System.Drawing.Point(22, 18);
+            this.etiquetaResumen.Name = "etiquetaResumen";
+            this.etiquetaResumen.Size = new System.Drawing.Size(600, 30);
+            this.etiquetaResumen.TabIndex = 0;
+            this.etiquetaResumen.Text = "Ingresos: Bs. 0.00     Gastos: Bs. 0.00";
             //
-            // btnActualizar
+            // botonActualizar
             //
-            this.btnActualizar.Location = new System.Drawing.Point(700, 15);
-            this.btnActualizar.Name = "btnActualizar";
-            this.btnActualizar.Size = new System.Drawing.Size(120, 32);
-            this.btnActualizar.TabIndex = 1;
-            this.btnActualizar.Text = "Actualizar";
-            this.btnActualizar.UseVisualStyleBackColor = true;
-            this.btnActualizar.Click += new System.EventHandler(this.BtnActualizar_Click);
+            this.botonActualizar.Location = new System.Drawing.Point(700, 15);
+            this.botonActualizar.Name = "botonActualizar";
+            this.botonActualizar.Size = new System.Drawing.Size(120, 32);
+            this.botonActualizar.TabIndex = 1;
+            this.botonActualizar.Text = "Actualizar";
+            this.botonActualizar.UseVisualStyleBackColor = true;
+            this.botonActualizar.Click += new System.EventHandler(this.BotonActualizar_Click);
             //
-            // dgvMovimientos
+            // tablaMovimientos
             //
-            this.dgvMovimientos.AllowUserToAddRows = false;
-            this.dgvMovimientos.AllowUserToDeleteRows = false;
-            this.dgvMovimientos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvMovimientos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.colMovimientoId.HeaderText = "N.º";
-            this.colMovimientoId.Name = "movimientoId";
-            this.colMovimientoId.FillWeight = 35F;
-            this.colMovimientoTipo.HeaderText = "Tipo";
-            this.colMovimientoTipo.Name = "movimientoTipo";
-            this.colMovimientoTipo.FillWeight = 65F;
-            this.colMovimientoCategoria.HeaderText = "Categoría";
-            this.colMovimientoCategoria.Name = "movimientoCategoria";
-            this.colMovimientoCategoria.FillWeight = 90F;
-            this.colMovimientoDescripcion.HeaderText = "Descripción";
-            this.colMovimientoDescripcion.Name = "movimientoDescripcion";
-            this.colMovimientoDescripcion.FillWeight = 130F;
-            this.colMovimientoMonto.HeaderText = "Monto (Bs.)";
-            this.colMovimientoMonto.Name = "movimientoMonto";
-            this.colMovimientoMonto.FillWeight = 80F;
-            this.colMovimientoFecha.HeaderText = "Fecha";
-            this.colMovimientoFecha.Name = "movimientoFecha";
-            this.colMovimientoFecha.FillWeight = 95F;
-            this.dgvMovimientos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-                this.colMovimientoId, this.colMovimientoTipo, this.colMovimientoCategoria,
-                this.colMovimientoDescripcion, this.colMovimientoMonto, this.colMovimientoFecha});
-            this.dgvMovimientos.Location = new System.Drawing.Point(15, 58);
-            this.dgvMovimientos.Name = "dgvMovimientos";
-            this.dgvMovimientos.ReadOnly = true;
-            this.dgvMovimientos.RowHeadersVisible = false;
-            this.dgvMovimientos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvMovimientos.Size = new System.Drawing.Size(805, 410);
-            this.dgvMovimientos.TabIndex = 2;
+            this.tablaMovimientos.AllowUserToAddRows = false;
+            this.tablaMovimientos.AllowUserToDeleteRows = false;
+            this.tablaMovimientos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.tablaMovimientos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.columnaMovimientoIdentificador.HeaderText = "N.º";
+            this.columnaMovimientoIdentificador.Name = "movimientoIdentificador";
+            this.columnaMovimientoIdentificador.FillWeight = 35F;
+            this.columnaMovimientoTipo.HeaderText = "Tipo";
+            this.columnaMovimientoTipo.Name = "movimientoTipo";
+            this.columnaMovimientoTipo.FillWeight = 65F;
+            this.columnaMovimientoCategoria.HeaderText = "Categoría";
+            this.columnaMovimientoCategoria.Name = "movimientoCategoria";
+            this.columnaMovimientoCategoria.FillWeight = 90F;
+            this.columnaMovimientoDescripcion.HeaderText = "Descripción";
+            this.columnaMovimientoDescripcion.Name = "movimientoDescripcion";
+            this.columnaMovimientoDescripcion.FillWeight = 130F;
+            this.columnaMovimientoMonto.HeaderText = "Monto (Bs.)";
+            this.columnaMovimientoMonto.Name = "movimientoMonto";
+            this.columnaMovimientoMonto.FillWeight = 80F;
+            this.columnaMovimientoFecha.HeaderText = "Fecha";
+            this.columnaMovimientoFecha.Name = "movimientoFecha";
+            this.columnaMovimientoFecha.FillWeight = 95F;
+            this.tablaMovimientos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+                this.columnaMovimientoIdentificador, this.columnaMovimientoTipo, this.columnaMovimientoCategoria,
+                this.columnaMovimientoDescripcion, this.columnaMovimientoMonto, this.columnaMovimientoFecha});
+            this.tablaMovimientos.Location = new System.Drawing.Point(15, 58);
+            this.tablaMovimientos.Name = "tablaMovimientos";
+            this.tablaMovimientos.ReadOnly = true;
+            this.tablaMovimientos.RowHeadersVisible = false;
+            this.tablaMovimientos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.tablaMovimientos.Size = new System.Drawing.Size(805, 410);
+            this.tablaMovimientos.TabIndex = 2;
             //
-            // tabPresupuesto
+            // pestanaPresupuesto
             //
-            this.tabPresupuesto.Controls.Add(this.grupoPeriodo);
-            this.tabPresupuesto.Controls.Add(this.lblGastoDescripcion);
-            this.tabPresupuesto.Controls.Add(this.txtGastoDescripcion);
-            this.tabPresupuesto.Controls.Add(this.lblGastoMonto);
-            this.tabPresupuesto.Controls.Add(this.nudGasto);
-            this.tabPresupuesto.Controls.Add(this.btnRegistrarGasto);
-            this.tabPresupuesto.Controls.Add(this.dgvGastos);
-            this.tabPresupuesto.Controls.Add(this.btnEliminarGasto);
-            this.tabPresupuesto.Controls.Add(this.lblResumenPresupuesto);
-            this.tabPresupuesto.Location = new System.Drawing.Point(4, 22);
-            this.tabPresupuesto.Name = "tabPresupuesto";
-            this.tabPresupuesto.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPresupuesto.Size = new System.Drawing.Size(847, 494);
-            this.tabPresupuesto.TabIndex = 2;
-            this.tabPresupuesto.Text = "Presupuesto";
-            this.tabPresupuesto.UseVisualStyleBackColor = true;
+            this.pestanaPresupuesto.Controls.Add(this.grupoPeriodo);
+            this.pestanaPresupuesto.Controls.Add(this.etiquetaGastoDescripcion);
+            this.pestanaPresupuesto.Controls.Add(this.cuadroTextoGastoDescripcion);
+            this.pestanaPresupuesto.Controls.Add(this.etiquetaGastoMonto);
+            this.pestanaPresupuesto.Controls.Add(this.selectorNumericoGasto);
+            this.pestanaPresupuesto.Controls.Add(this.botonRegistrarGasto);
+            this.pestanaPresupuesto.Controls.Add(this.tablaGastos);
+            this.pestanaPresupuesto.Controls.Add(this.botonEliminarGasto);
+            this.pestanaPresupuesto.Controls.Add(this.etiquetaResumenPresupuesto);
+            this.pestanaPresupuesto.Location = new System.Drawing.Point(4, 22);
+            this.pestanaPresupuesto.Name = "pestanaPresupuesto";
+            this.pestanaPresupuesto.Padding = new System.Windows.Forms.Padding(3);
+            this.pestanaPresupuesto.Size = new System.Drawing.Size(847, 494);
+            this.pestanaPresupuesto.TabIndex = 2;
+            this.pestanaPresupuesto.Text = "Presupuesto";
+            this.pestanaPresupuesto.UseVisualStyleBackColor = true;
             //
             // grupoPeriodo
             //
-            this.grupoPeriodo.Controls.Add(this.lblDesde);
-            this.grupoPeriodo.Controls.Add(this.dtpDesde);
-            this.grupoPeriodo.Controls.Add(this.lblHasta);
-            this.grupoPeriodo.Controls.Add(this.dtpHasta);
-            this.grupoPeriodo.Controls.Add(this.lblMontoTotal);
-            this.grupoPeriodo.Controls.Add(this.nudPresupuesto);
-            this.grupoPeriodo.Controls.Add(this.btnGuardarPresupuesto);
+            this.grupoPeriodo.Controls.Add(this.etiquetaDesde);
+            this.grupoPeriodo.Controls.Add(this.selectorFechaDesde);
+            this.grupoPeriodo.Controls.Add(this.etiquetaHasta);
+            this.grupoPeriodo.Controls.Add(this.selectorFechaHasta);
+            this.grupoPeriodo.Controls.Add(this.etiquetaMontoTotal);
+            this.grupoPeriodo.Controls.Add(this.selectorNumericoPresupuesto);
+            this.grupoPeriodo.Controls.Add(this.botonGuardarPresupuesto);
             this.grupoPeriodo.Location = new System.Drawing.Point(14, 12);
             this.grupoPeriodo.Name = "grupoPeriodo";
             this.grupoPeriodo.Size = new System.Drawing.Size(810, 118);
@@ -336,184 +336,185 @@ namespace trabajo_practico_banco
             this.grupoPeriodo.TabStop = false;
             this.grupoPeriodo.Text = "Presupuesto del período";
             //
-            // lblDesde
+            // etiquetaDesde
             //
-            this.lblDesde.Location = new System.Drawing.Point(16, 32);
-            this.lblDesde.Name = "lblDesde";
-            this.lblDesde.Size = new System.Drawing.Size(60, 24);
-            this.lblDesde.TabIndex = 0;
-            this.lblDesde.Text = "Desde:";
+            this.etiquetaDesde.Location = new System.Drawing.Point(16, 32);
+            this.etiquetaDesde.Name = "etiquetaDesde";
+            this.etiquetaDesde.Size = new System.Drawing.Size(60, 24);
+            this.etiquetaDesde.TabIndex = 0;
+            this.etiquetaDesde.Text = "Desde:";
             //
-            // dtpDesde
+            // selectorFechaDesde
             //
-            this.dtpDesde.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpDesde.Location = new System.Drawing.Point(80, 26);
-            this.dtpDesde.Name = "dtpDesde";
-            this.dtpDesde.Size = new System.Drawing.Size(135, 20);
-            this.dtpDesde.TabIndex = 1;
+            this.selectorFechaDesde.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.selectorFechaDesde.Location = new System.Drawing.Point(80, 26);
+            this.selectorFechaDesde.Name = "selectorFechaDesde";
+            this.selectorFechaDesde.Size = new System.Drawing.Size(135, 20);
+            this.selectorFechaDesde.TabIndex = 1;
             //
-            // lblHasta
+            // etiquetaHasta
             //
-            this.lblHasta.Location = new System.Drawing.Point(235, 32);
-            this.lblHasta.Name = "lblHasta";
-            this.lblHasta.Size = new System.Drawing.Size(60, 24);
-            this.lblHasta.TabIndex = 2;
-            this.lblHasta.Text = "Hasta:";
+            this.etiquetaHasta.Location = new System.Drawing.Point(235, 32);
+            this.etiquetaHasta.Name = "etiquetaHasta";
+            this.etiquetaHasta.Size = new System.Drawing.Size(60, 24);
+            this.etiquetaHasta.TabIndex = 2;
+            this.etiquetaHasta.Text = "Hasta:";
             //
-            // dtpHasta
+            // selectorFechaHasta
             //
-            this.dtpHasta.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpHasta.Location = new System.Drawing.Point(300, 26);
-            this.dtpHasta.Name = "dtpHasta";
-            this.dtpHasta.Size = new System.Drawing.Size(135, 20);
-            this.dtpHasta.TabIndex = 3;
+            this.selectorFechaHasta.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.selectorFechaHasta.Location = new System.Drawing.Point(300, 26);
+            this.selectorFechaHasta.Name = "selectorFechaHasta";
+            this.selectorFechaHasta.Size = new System.Drawing.Size(135, 20);
+            this.selectorFechaHasta.TabIndex = 3;
             //
-            // lblMontoTotal
+            // etiquetaMontoTotal
             //
-            this.lblMontoTotal.Location = new System.Drawing.Point(455, 32);
-            this.lblMontoTotal.Name = "lblMontoTotal";
-            this.lblMontoTotal.Size = new System.Drawing.Size(135, 24);
-            this.lblMontoTotal.TabIndex = 4;
-            this.lblMontoTotal.Text = "Monto total (Bs.):";
+            this.etiquetaMontoTotal.Location = new System.Drawing.Point(455, 32);
+            this.etiquetaMontoTotal.Name = "etiquetaMontoTotal";
+            this.etiquetaMontoTotal.Size = new System.Drawing.Size(135, 24);
+            this.etiquetaMontoTotal.TabIndex = 4;
+            this.etiquetaMontoTotal.Text = "Monto total (Bs.):";
             //
-            // nudPresupuesto
+            // selectorNumericoPresupuesto
             //
-            this.nudPresupuesto.DecimalPlaces = 2;
-            this.nudPresupuesto.Location = new System.Drawing.Point(590, 26);
-            this.nudPresupuesto.Maximum = 9999999999M;
-            this.nudPresupuesto.Name = "nudPresupuesto";
-            this.nudPresupuesto.Size = new System.Drawing.Size(190, 20);
-            this.nudPresupuesto.TabIndex = 5;
-            this.nudPresupuesto.ThousandsSeparator = true;
+            this.selectorNumericoPresupuesto.DecimalPlaces = 2;
+            this.selectorNumericoPresupuesto.Location = new System.Drawing.Point(590, 26);
+            this.selectorNumericoPresupuesto.Maximum = 9999999999M;
+            this.selectorNumericoPresupuesto.Name = "selectorNumericoPresupuesto";
+            this.selectorNumericoPresupuesto.Size = new System.Drawing.Size(190, 20);
+            this.selectorNumericoPresupuesto.TabIndex = 5;
+            this.selectorNumericoPresupuesto.ThousandsSeparator = true;
             //
-            // btnGuardarPresupuesto
+            // botonGuardarPresupuesto
             //
-            this.btnGuardarPresupuesto.Location = new System.Drawing.Point(590, 68);
-            this.btnGuardarPresupuesto.Name = "btnGuardarPresupuesto";
-            this.btnGuardarPresupuesto.Size = new System.Drawing.Size(190, 32);
-            this.btnGuardarPresupuesto.TabIndex = 6;
-            this.btnGuardarPresupuesto.Text = "Guardar presupuesto";
-            this.btnGuardarPresupuesto.UseVisualStyleBackColor = true;
-            this.btnGuardarPresupuesto.Click += new System.EventHandler(this.BtnGuardarPresupuesto_Click);
+            this.botonGuardarPresupuesto.Location = new System.Drawing.Point(590, 68);
+            this.botonGuardarPresupuesto.Name = "botonGuardarPresupuesto";
+            this.botonGuardarPresupuesto.Size = new System.Drawing.Size(190, 32);
+            this.botonGuardarPresupuesto.TabIndex = 6;
+            this.botonGuardarPresupuesto.Text = "Guardar presupuesto";
+            this.botonGuardarPresupuesto.UseVisualStyleBackColor = true;
+            this.botonGuardarPresupuesto.Click += new System.EventHandler(this.BotonGuardarPresupuesto_Click);
             //
-            // lblGastoDescripcion
+            // etiquetaGastoDescripcion
             //
-            this.lblGastoDescripcion.Location = new System.Drawing.Point(18, 148);
-            this.lblGastoDescripcion.Name = "lblGastoDescripcion";
-            this.lblGastoDescripcion.Size = new System.Drawing.Size(87, 24);
-            this.lblGastoDescripcion.TabIndex = 1;
-            this.lblGastoDescripcion.Text = "Descripción:";
+            this.etiquetaGastoDescripcion.Location = new System.Drawing.Point(18, 148);
+            this.etiquetaGastoDescripcion.Name = "etiquetaGastoDescripcion";
+            this.etiquetaGastoDescripcion.Size = new System.Drawing.Size(87, 24);
+            this.etiquetaGastoDescripcion.TabIndex = 1;
+            this.etiquetaGastoDescripcion.Text = "Descripción:";
             //
-            // txtGastoDescripcion
+            // cuadroTextoGastoDescripcion
             //
-            this.txtGastoDescripcion.Location = new System.Drawing.Point(105, 144);
-            this.txtGastoDescripcion.MaxLength = 150;
-            this.txtGastoDescripcion.Name = "txtGastoDescripcion";
-            this.txtGastoDescripcion.Size = new System.Drawing.Size(265, 20);
-            this.txtGastoDescripcion.TabIndex = 2;
+            this.cuadroTextoGastoDescripcion.Location = new System.Drawing.Point(105, 144);
+            this.cuadroTextoGastoDescripcion.MaxLength = 150;
+            this.cuadroTextoGastoDescripcion.Name = "cuadroTextoGastoDescripcion";
+            this.cuadroTextoGastoDescripcion.Size = new System.Drawing.Size(265, 20);
+            this.cuadroTextoGastoDescripcion.TabIndex = 2;
             //
-            // lblGastoMonto
+            // etiquetaGastoMonto
             //
-            this.lblGastoMonto.Location = new System.Drawing.Point(380, 148);
-            this.lblGastoMonto.Name = "lblGastoMonto";
-            this.lblGastoMonto.Size = new System.Drawing.Size(105, 24);
-            this.lblGastoMonto.TabIndex = 3;
-            this.lblGastoMonto.Text = "Monto (Bs.):";
+            this.etiquetaGastoMonto.Location = new System.Drawing.Point(380, 148);
+            this.etiquetaGastoMonto.Name = "etiquetaGastoMonto";
+            this.etiquetaGastoMonto.Size = new System.Drawing.Size(105, 24);
+            this.etiquetaGastoMonto.TabIndex = 3;
+            this.etiquetaGastoMonto.Text = "Monto (Bs.):";
             //
-            // nudGasto
+            // selectorNumericoGasto
             //
-            this.nudGasto.DecimalPlaces = 2;
-            this.nudGasto.Location = new System.Drawing.Point(485, 144);
-            this.nudGasto.Maximum = 9999999999M;
-            this.nudGasto.Name = "nudGasto";
-            this.nudGasto.Size = new System.Drawing.Size(125, 20);
-            this.nudGasto.TabIndex = 4;
-            this.nudGasto.ThousandsSeparator = true;
+            this.selectorNumericoGasto.DecimalPlaces = 2;
+            this.selectorNumericoGasto.Location = new System.Drawing.Point(485, 144);
+            this.selectorNumericoGasto.Maximum = 9999999999M;
+            this.selectorNumericoGasto.Name = "selectorNumericoGasto";
+            this.selectorNumericoGasto.Size = new System.Drawing.Size(125, 20);
+            this.selectorNumericoGasto.TabIndex = 4;
+            this.selectorNumericoGasto.ThousandsSeparator = true;
             //
-            // btnRegistrarGasto
+            // botonRegistrarGasto
             //
-            this.btnRegistrarGasto.Location = new System.Drawing.Point(630, 142);
-            this.btnRegistrarGasto.Name = "btnRegistrarGasto";
-            this.btnRegistrarGasto.Size = new System.Drawing.Size(160, 32);
-            this.btnRegistrarGasto.TabIndex = 5;
-            this.btnRegistrarGasto.Text = "Registrar gasto";
-            this.btnRegistrarGasto.UseVisualStyleBackColor = true;
-            this.btnRegistrarGasto.Click += new System.EventHandler(this.BtnRegistrarGasto_Click);
+            this.botonRegistrarGasto.Location = new System.Drawing.Point(630, 142);
+            this.botonRegistrarGasto.Name = "botonRegistrarGasto";
+            this.botonRegistrarGasto.Size = new System.Drawing.Size(160, 32);
+            this.botonRegistrarGasto.TabIndex = 5;
+            this.botonRegistrarGasto.Text = "Registrar gasto";
+            this.botonRegistrarGasto.UseVisualStyleBackColor = true;
+            this.botonRegistrarGasto.Click += new System.EventHandler(this.BotonRegistrarGasto_Click);
             //
-            // dgvGastos
+            // tablaGastos
             //
-            this.dgvGastos.AllowUserToAddRows = false;
-            this.dgvGastos.AllowUserToDeleteRows = false;
-            this.dgvGastos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvGastos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.colGastoId.HeaderText = "Id";
-            this.colGastoId.Name = "gastoId";
-            this.colGastoId.Visible = false;
-            this.colGastoDescripcion.HeaderText = "Descripción";
-            this.colGastoDescripcion.Name = "gastoDescripcion";
-            this.colGastoDescripcion.FillWeight = 180F;
-            this.colGastoMonto.HeaderText = "Monto (Bs.)";
-            this.colGastoMonto.Name = "gastoMonto";
-            this.colGastoMonto.FillWeight = 80F;
-            this.colGastoFecha.HeaderText = "Fecha";
-            this.colGastoFecha.Name = "gastoFecha";
-            this.colGastoFecha.FillWeight = 90F;
-            this.dgvGastos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-                this.colGastoId, this.colGastoDescripcion, this.colGastoMonto, this.colGastoFecha});
-            this.dgvGastos.Location = new System.Drawing.Point(14, 188);
-            this.dgvGastos.MultiSelect = false;
-            this.dgvGastos.Name = "dgvGastos";
-            this.dgvGastos.ReadOnly = true;
-            this.dgvGastos.RowHeadersVisible = false;
-            this.dgvGastos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvGastos.Size = new System.Drawing.Size(810, 238);
-            this.dgvGastos.TabIndex = 6;
+            this.tablaGastos.AllowUserToAddRows = false;
+            this.tablaGastos.AllowUserToDeleteRows = false;
+            this.tablaGastos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.tablaGastos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.columnaGastoIdentificador.HeaderText = "Id";
+            this.columnaGastoIdentificador.Name = "gastoIdentificador";
+            this.columnaGastoIdentificador.Visible = false;
+            this.columnaGastoDescripcion.HeaderText = "Descripción";
+            this.columnaGastoDescripcion.Name = "gastoDescripcion";
+            this.columnaGastoDescripcion.FillWeight = 180F;
+            this.columnaGastoMonto.HeaderText = "Monto (Bs.)";
+            this.columnaGastoMonto.Name = "gastoMonto";
+            this.columnaGastoMonto.FillWeight = 80F;
+            this.columnaGastoFecha.HeaderText = "Fecha";
+            this.columnaGastoFecha.Name = "gastoFecha";
+            this.columnaGastoFecha.FillWeight = 90F;
+            this.tablaGastos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+                this.columnaGastoIdentificador, this.columnaGastoDescripcion, this.columnaGastoMonto, this.columnaGastoFecha});
+            this.tablaGastos.Location = new System.Drawing.Point(14, 188);
+            this.tablaGastos.MultiSelect = false;
+            this.tablaGastos.Name = "tablaGastos";
+            this.tablaGastos.ReadOnly = true;
+            this.tablaGastos.RowHeadersVisible = false;
+            this.tablaGastos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.tablaGastos.Size = new System.Drawing.Size(810, 238);
+            this.tablaGastos.TabIndex = 6;
             //
-            // btnEliminarGasto
+            // botonEliminarGasto
             //
-            this.btnEliminarGasto.Location = new System.Drawing.Point(14, 434);
-            this.btnEliminarGasto.Name = "btnEliminarGasto";
-            this.btnEliminarGasto.Size = new System.Drawing.Size(145, 30);
-            this.btnEliminarGasto.TabIndex = 7;
-            this.btnEliminarGasto.Text = "Eliminar gasto";
-            this.btnEliminarGasto.UseVisualStyleBackColor = true;
-            this.btnEliminarGasto.Click += new System.EventHandler(this.BtnEliminarGasto_Click);
+            this.botonEliminarGasto.Location = new System.Drawing.Point(14, 434);
+            this.botonEliminarGasto.Name = "botonEliminarGasto";
+            this.botonEliminarGasto.Size = new System.Drawing.Size(145, 30);
+            this.botonEliminarGasto.TabIndex = 7;
+            this.botonEliminarGasto.Text = "Eliminar gasto";
+            this.botonEliminarGasto.UseVisualStyleBackColor = true;
+            this.botonEliminarGasto.Click += new System.EventHandler(this.BotonEliminarGasto_Click);
             //
-            // lblResumenPresupuesto
+            // etiquetaResumenPresupuesto
             //
-            this.lblResumenPresupuesto.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblResumenPresupuesto.Location = new System.Drawing.Point(175, 434);
-            this.lblResumenPresupuesto.Name = "lblResumenPresupuesto";
-            this.lblResumenPresupuesto.Size = new System.Drawing.Size(640, 32);
-            this.lblResumenPresupuesto.TabIndex = 8;
+            this.etiquetaResumenPresupuesto.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.etiquetaResumenPresupuesto.Location = new System.Drawing.Point(175, 434);
+            this.etiquetaResumenPresupuesto.Name = "etiquetaResumenPresupuesto";
+            this.etiquetaResumenPresupuesto.Size = new System.Drawing.Size(640, 32);
+            this.etiquetaResumenPresupuesto.TabIndex = 8;
             //
             // FormInicio
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(900, 610);
-            this.Controls.Add(this.lblBienvenida);
-            this.Controls.Add(this.lblSaldo);
-            this.Controls.Add(this.pestanas);
+            this.Controls.Add(this.etiquetaBienvenida);
+            this.Controls.Add(this.etiquetaSaldo);
+            this.Controls.Add(this.controlPestanas);
             this.MinimumSize = new System.Drawing.Size(760, 540);
             this.Name = "FormInicio";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Control de ingresos y gastos";
-            ((System.ComponentModel.ISupportInitialize)(this.nudMonto)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvMovimientos)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPresupuesto)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGasto)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvGastos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoMonto)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tablaMovimientos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoPresupuesto)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.selectorNumericoGasto)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tablaGastos)).EndInit();
             this.grupoPeriodo.ResumeLayout(false);
-            this.pestanas.ResumeLayout(false);
-            this.tabRegistro.ResumeLayout(false);
-            this.tabRegistro.PerformLayout();
-            this.tabHistorial.ResumeLayout(false);
-            this.tabPresupuesto.ResumeLayout(false);
-            this.tabPresupuesto.PerformLayout();
+            this.controlPestanas.ResumeLayout(false);
+            this.pestanaRegistro.ResumeLayout(false);
+            this.pestanaRegistro.PerformLayout();
+            this.pestanaHistorial.ResumeLayout(false);
+            this.pestanaPresupuesto.ResumeLayout(false);
+            this.pestanaPresupuesto.PerformLayout();
             this.ResumeLayout(false);
         }
 
         #endregion
     }
 }
+

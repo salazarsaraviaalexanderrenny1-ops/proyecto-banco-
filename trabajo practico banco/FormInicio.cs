@@ -14,20 +14,20 @@ namespace trabajo_practico_banco
         private readonly CN_Movimiento movimientosServicio = new CN_Movimiento();
         private readonly CN_Presupuesto presupuestoServicio = new CN_Presupuesto();
         private int periodoPresupuestoId;
-        private ComboBox cmbTipo;
-        private ComboBox cmbCategoria;
-        private TextBox txtDescripcion;
-        private NumericUpDown nudMonto;
-        private DataGridView dgvMovimientos;
-        private Label lblSaldo;
-        private Label lblResumen;
-        private DateTimePicker dtpDesde;
-        private DateTimePicker dtpHasta;
-        private NumericUpDown nudPresupuesto;
-        private TextBox txtGastoDescripcion;
-        private NumericUpDown nudGasto;
-        private DataGridView dgvGastos;
-        private Label lblResumenPresupuesto;
+        private ComboBox listaTipo;
+        private ComboBox listaCategoria;
+        private TextBox cuadroTextoDescripcion;
+        private NumericUpDown selectorNumericoMonto;
+        private DataGridView tablaMovimientos;
+        private Label etiquetaSaldo;
+        private Label etiquetaResumen;
+        private DateTimePicker selectorFechaDesde;
+        private DateTimePicker selectorFechaHasta;
+        private NumericUpDown selectorNumericoPresupuesto;
+        private TextBox cuadroTextoGastoDescripcion;
+        private NumericUpDown selectorNumericoGasto;
+        private DataGridView tablaGastos;
+        private Label etiquetaResumenPresupuesto;
 
         public FormInicio() : this(string.Empty)
         {
@@ -37,33 +37,33 @@ namespace trabajo_practico_banco
         {
             this.usuario = usuario;
             InitializeComponent();
-            lblBienvenida.Text = "Hola, " + usuario;
+            etiquetaBienvenida.Text = "Hola, " + usuario;
             Load += FormInicio_Load;
         }
 
-        private void BtnActualizar_Click(object sender, EventArgs e)
+        private void BotonActualizar_Click(object sender, EventArgs e)
         {
             CargarMovimientos();
         }
 
-        private void CmbTipo_SelectedIndexChanged(object sender, EventArgs e)
+        private void ListaTipo_SelectedIndexChanged(object sender, EventArgs e)
         {
             CargarCategorias();
         }
 
         private void CargarCategorias()
         {
-            if (cmbCategoria == null || cmbTipo == null || cmbTipo.SelectedItem == null)
+            if (listaCategoria == null || listaTipo == null || listaTipo.SelectedItem == null)
                 return;
 
-            cmbCategoria.Items.Clear();
+            listaCategoria.Items.Clear();
 
-            if (Convert.ToString(cmbTipo.SelectedItem) == "Ingreso")
-                cmbCategoria.Items.AddRange(new object[] { "Sueldo", "Becas", "Ventas", "Otros" });
+            if (Convert.ToString(listaTipo.SelectedItem) == "Ingreso")
+                listaCategoria.Items.AddRange(new object[] { "Sueldo", "Becas", "Ventas", "Otros" });
             else
-                cmbCategoria.Items.AddRange(new object[] { "Alimentación", "Transporte", "Servicios", "Otros" });
+                listaCategoria.Items.AddRange(new object[] { "Alimentación", "Transporte", "Servicios", "Otros" });
 
-            cmbCategoria.SelectedIndex = 0;
+            listaCategoria.SelectedIndex = 0;
         }
 
         private void FormInicio_Load(object sender, EventArgs e)
@@ -98,20 +98,20 @@ namespace trabajo_practico_banco
             if (periodo != null)
             {
                 periodoPresupuestoId = periodo.Id;
-                dtpDesde.Value = periodo.Desde;
-                dtpHasta.Value = periodo.Hasta;
-                nudPresupuesto.Value = Math.Min(nudPresupuesto.Maximum, periodo.MontoTotal);
+                selectorFechaDesde.Value = periodo.Desde;
+                selectorFechaHasta.Value = periodo.Hasta;
+                selectorNumericoPresupuesto.Value = Math.Min(selectorNumericoPresupuesto.Maximum, periodo.MontoTotal);
             }
 
             CargarGastosPresupuesto();
         }
 
-        private void BtnGuardarPresupuesto_Click(object sender, EventArgs e)
+        private void BotonGuardarPresupuesto_Click(object sender, EventArgs e)
         {
             try
             {
                 periodoPresupuestoId = presupuestoServicio.GuardarPeriodo(
-                    usuario, dtpDesde.Value.Date, dtpHasta.Value.Date, nudPresupuesto.Value);
+                    usuario, selectorFechaDesde.Value.Date, selectorFechaHasta.Value.Date, selectorNumericoPresupuesto.Value);
                 CargarGastosPresupuesto();
                 MessageBox.Show("Presupuesto guardado.", "Guardado",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -123,14 +123,14 @@ namespace trabajo_practico_banco
             }
         }
 
-        private void BtnRegistrarGasto_Click(object sender, EventArgs e)
+        private void BotonRegistrarGasto_Click(object sender, EventArgs e)
         {
             try
             {
                 presupuestoServicio.RegistrarGasto(
-                    periodoPresupuestoId, txtGastoDescripcion.Text, nudGasto.Value);
-                txtGastoDescripcion.Clear();
-                nudGasto.Value = 0;
+                    periodoPresupuestoId, cuadroTextoGastoDescripcion.Text, selectorNumericoGasto.Value);
+                cuadroTextoGastoDescripcion.Clear();
+                selectorNumericoGasto.Value = 0;
                 CargarGastosPresupuesto();
             }
             catch (Exception ex)
@@ -140,16 +140,16 @@ namespace trabajo_practico_banco
             }
         }
 
-        private void BtnEliminarGasto_Click(object sender, EventArgs e)
+        private void BotonEliminarGasto_Click(object sender, EventArgs e)
         {
-            if (dgvGastos.CurrentRow == null)
+            if (tablaGastos.CurrentRow == null)
             {
                 MessageBox.Show("Selecciona un gasto de la lista.", "Dato requerido",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
-            int id = Convert.ToInt32(dgvGastos.CurrentRow.Cells["gastoId"].Value);
+            int id = Convert.ToInt32(tablaGastos.CurrentRow.Cells["gastoIdentificador"].Value);
             if (MessageBox.Show("¿Eliminar el gasto seleccionado?", "Confirmar",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
                 return;
@@ -171,26 +171,26 @@ namespace trabajo_practico_banco
             List<GastoPresupuesto> gastos = presupuestoServicio.ListarGastos(periodoPresupuestoId);
             decimal gastado = 0;
 
-            dgvGastos.Rows.Clear();
+            tablaGastos.Rows.Clear();
             foreach (GastoPresupuesto gasto in gastos)
             {
                 gastado += gasto.Monto;
-                dgvGastos.Rows.Add(
+                tablaGastos.Rows.Add(
                     gasto.Id,
                     gasto.Descripcion,
                     gasto.Monto.ToString("N2"),
                     gasto.Fecha.ToString("dd/MM/yyyy HH:mm"));
             }
 
-            decimal disponible = nudPresupuesto.Value - gastado;
-            lblResumenPresupuesto.Text = "Presupuesto: Bs. " + nudPresupuesto.Value.ToString("N2")
+            decimal disponible = selectorNumericoPresupuesto.Value - gastado;
+            etiquetaResumenPresupuesto.Text = "Presupuesto: Bs. " + selectorNumericoPresupuesto.Value.ToString("N2")
                 + "     Gastado: Bs. " + gastado.ToString("N2")
                 + "     Disponible: Bs. " + disponible.ToString("N2");
         }
 
-        private void BtnGuardar_Click(object sender, EventArgs e)
+        private void BotonGuardarMovimiento_Click(object sender, EventArgs e)
         {
-            if (nudMonto.Value <= 0)
+            if (selectorNumericoMonto.Value <= 0)
             {
                 MessageBox.Show("Escribe un monto mayor que cero.", "Dato requerido",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -201,16 +201,16 @@ namespace trabajo_practico_banco
             {
                 Movimiento movimiento = new Movimiento
                 {
-                    Tipo = Convert.ToString(cmbTipo.SelectedItem),
-                    Categoria = Convert.ToString(cmbCategoria.SelectedItem),
-                    Descripcion = txtDescripcion.Text.Trim(),
-                    Monto = nudMonto.Value,
+                    Tipo = Convert.ToString(listaTipo.SelectedItem),
+                    Categoria = Convert.ToString(listaCategoria.SelectedItem),
+                    Descripcion = cuadroTextoDescripcion.Text.Trim(),
+                    Monto = selectorNumericoMonto.Value,
                     Fecha = DateTime.Now
                 };
 
                 movimientosServicio.Registrar(usuario, movimiento);
-                txtDescripcion.Clear();
-                nudMonto.Value = 0;
+                cuadroTextoDescripcion.Clear();
+                selectorNumericoMonto.Value = 0;
                 CargarMovimientos();
 
                 MessageBox.Show("El movimiento se guardó correctamente.", "Guardado",
@@ -229,7 +229,7 @@ namespace trabajo_practico_banco
             decimal ingresos = 0;
             decimal gastos = 0;
 
-            dgvMovimientos.Rows.Clear();
+            tablaMovimientos.Rows.Clear();
 
             foreach (Movimiento movimiento in lista)
             {
@@ -238,7 +238,7 @@ namespace trabajo_practico_banco
                 else
                     gastos += movimiento.Monto;
 
-                dgvMovimientos.Rows.Add(
+                tablaMovimientos.Rows.Add(
                     movimiento.Id,
                     movimiento.Tipo,
                     movimiento.Categoria,
@@ -250,9 +250,10 @@ namespace trabajo_practico_banco
             }
 
             decimal saldo = movimientosServicio.ObtenerSaldo(usuario);
-            lblSaldo.Text = "Saldo disponible: Bs. " + saldo.ToString("N2");
-            lblResumen.Text = "Ingresos: Bs. " + ingresos.ToString("N2")
+            etiquetaSaldo.Text = "Saldo disponible: Bs. " + saldo.ToString("N2");
+            etiquetaResumen.Text = "Ingresos: Bs. " + ingresos.ToString("N2")
                 + "     Gastos: Bs. " + gastos.ToString("N2");
         }
     }
 }
+
