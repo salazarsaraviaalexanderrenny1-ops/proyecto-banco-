@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.12.12412.261 stable
+VisualStudioVersion = 18.12.12412.261
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "trabajo practico banco", "trabajo practico banco\trabajo practico banco.csproj", "{A30DBF95-3BB7-4985-83BF-3E2728A470D3}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "capanegocio", "capanegocio\capanegocio.csproj", "{EA68128C-5EB0-40BB-AD0A-E57512E14A2A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "capaentidad", "capaentidad\capaentidad.csproj", "{EC41B582-BCE6-4333-9842-EA9CD14262DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaConexionMySQL", "PruebaConexionMySQL.\PruebaConexionMySQL.csproj", "{7F712B16-CD5A-4C88-AF7F-4B4C4FB665D4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{EC41B582-BCE6-4333-9842-EA9CD14262DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC41B582-BCE6-4333-9842-EA9CD14262DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC41B582-BCE6-4333-9842-EA9CD14262DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F712B16-CD5A-4C88-AF7F-4B4C4FB665D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F712B16-CD5A-4C88-AF7F-4B4C4FB665D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F712B16-CD5A-4C88-AF7F-4B4C4FB665D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F712B16-CD5A-4C88-AF7F-4B4C4FB665D4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
