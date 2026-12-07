@@ -77,7 +77,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTabla(conexion);
+                //AsegurarTabla(conexion);
 
                 const string sql = @"INSERT INTO movimientos
                     (usuario, tipo, categoria, descripcion, monto, fecha)
@@ -105,7 +105,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTabla(conexion);
+                //AsegurarTabla(conexion);
 
                 const string sql = @"SELECT id, tipo, categoria, descripcion, monto, fecha
                     FROM movimientos
@@ -144,7 +144,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTabla(conexion);
+                //AsegurarTabla(conexion);
 
                 const string sql = @"SELECT COALESCE(
                     SUM(CASE WHEN tipo = 'Ingreso' THEN monto ELSE -monto END), 0)
@@ -157,6 +157,64 @@ namespace trabajo_practico_banco.CapaDatos
                     return Convert.ToDecimal(comando.ExecuteScalar());
                 }
             }
+        }
+        public List<Movimiento> Buscar(string usuario, DateTime? desde, DateTime? hasta, string categoria)
+        {
+            List<Movimiento> movimientos = new List<Movimiento>();
+
+            using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
+            {
+                conexion.Open();
+
+                string sql = @"SELECT id, tipo, categoria, descripcion, monto, fecha
+                    FROM movimientos
+                    WHERE usuario = @usuario";
+
+                if (desde.HasValue)
+                    sql += " AND DATE(fecha) >= @desde";
+
+                if (hasta.HasValue)
+                    sql += " AND DATE(fecha) <= @hasta";
+
+                if (!string.IsNullOrWhiteSpace(categoria) && categoria != "Todas")
+                    sql += " AND categoria = @categoria";
+
+                sql += " ORDER BY fecha DESC, id DESC";
+
+                using (MySqlCommand comando = new MySqlCommand(sql, conexion))
+                {
+                    comando.Parameters.AddWithValue("@usuario", usuario);
+
+                    if (desde.HasValue)
+                        comando.Parameters.AddWithValue("@desde", desde.Value.Date);
+
+                    if (hasta.HasValue)
+                        comando.Parameters.AddWithValue("@hasta", hasta.Value.Date);
+
+                    if (!string.IsNullOrWhiteSpace(categoria) && categoria != "Todas")
+                        comando.Parameters.AddWithValue("@categoria", categoria);
+
+                    using (MySqlDataReader lector = comando.ExecuteReader())
+                    {
+                        while (lector.Read())
+                        {
+                            movimientos.Add(new Movimiento
+                            {
+                                Id = Convert.ToInt32(lector["id"]),
+                                Tipo = Convert.ToString(lector["tipo"]),
+                                Categoria = Convert.ToString(lector["categoria"]),
+                                Descripcion = lector["descripcion"] == DBNull.Value
+                                    ? ""
+                                    : Convert.ToString(lector["descripcion"]),
+                                Monto = Convert.ToDecimal(lector["monto"]),
+                                Fecha = Convert.ToDateTime(lector["fecha"])
+                            });
+                        }
+                    }
+                }
+            }
+
+            return movimientos;
         }
     }
 
@@ -216,7 +274,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTablas(conexion);
+                //AsegurarTablas(conexion);
 
                 using (MySqlCommand comando = new MySqlCommand(sql, conexion))
                 {
@@ -252,7 +310,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTablas(conexion);
+                //AsegurarTablas(conexion);
 
                 using (MySqlCommand comando = new MySqlCommand(sql, conexion))
                 {
@@ -279,7 +337,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTablas(conexion);
+                //AsegurarTablas(conexion);
 
                 using (MySqlCommand comando = new MySqlCommand(sql, conexion))
                 {
@@ -313,7 +371,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTablas(conexion);
+                //AsegurarTablas(conexion);
 
                 using (MySqlCommand comando = new MySqlCommand(sql, conexion))
                 {
@@ -331,7 +389,7 @@ namespace trabajo_practico_banco.CapaDatos
             using (MySqlConnection conexion = new MySqlConnection(Db.Cadena))
             {
                 conexion.Open();
-                AsegurarTablas(conexion);
+                //AsegurarTablas(conexion);
 
                 using (MySqlCommand comando = new MySqlCommand(
                     "DELETE FROM presupuesto_gastos WHERE id = @id", conexion))
