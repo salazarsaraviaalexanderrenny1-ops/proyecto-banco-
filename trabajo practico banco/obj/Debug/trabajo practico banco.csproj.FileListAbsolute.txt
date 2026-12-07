@@ -1,1 +1,20 @@
 C:\Users\User\AppData\Local\Temporary Projects\trabajo practico banco\bin\Debug\trabajo practico banco.exe.config
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.exe.config
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.exe
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capaentidad.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capanegocio.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capa datos.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\MySql.Data.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capanegocio.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capaentidad.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capa datos.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.AssemblyReference.cache
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.Form1.resources
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.FormInicio.resources
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.Properties.Resources.resources
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.GenerateResource.cache
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.CoreCompileInputs.cache
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo .AF5A789D.Up2Date
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.exe
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.pdb
