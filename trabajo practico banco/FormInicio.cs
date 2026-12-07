@@ -254,6 +254,25 @@ namespace trabajo_practico_banco
             etiquetaResumen.Text = "Ingresos: Bs. " + ingresos.ToString("N2")
                 + "     Gastos: Bs. " + gastos.ToString("N2");
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            DialogResult respuesta = MessageBox.Show(
+        "¿Desea cerrar sesión?",
+        "Cerrar sesión",
+        MessageBoxButtons.YesNo,
+        MessageBoxIcon.Question
+    );
+
+            if (respuesta == DialogResult.Yes)
+            {
+                Form1 login = new Form1();
+                login.Show();
+
+                this.Close();
+            }
+
+        }
     }
 }
 

@@ -18,3 +18,30 @@ C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practic
 C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo .AF5A789D.Up2Date
 C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.exe
 C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\Google.Protobuf.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\ZstdSharp.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\BouncyCastle.Cryptography.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Memory.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Buffers.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Compression.LZ4.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.IO.Pipelines.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Hash.xxHash.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Numerics.Vectors.dll
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\capa datos.dll.config
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\MySql.Data.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\Google.Protobuf.pdb
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\Google.Protobuf.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\BouncyCastle.Cryptography.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Memory.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Buffers.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Compression.LZ4.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.IO.Pipelines.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\K4os.Hash.xxHash.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\bin\Debug\System.Numerics.Vectors.xml
+C:\ROSSY CALANI\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.FrmRegistrar.resources

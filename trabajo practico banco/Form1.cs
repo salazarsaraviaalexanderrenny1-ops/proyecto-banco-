@@ -54,6 +54,12 @@ namespace trabajo_practico_banco
                 botonIngresar.Enabled = true;
             }
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            FrmRegistrar formulario = new FrmRegistrar();
+            formulario.ShowDialog();
+        }
     }
 }
 
