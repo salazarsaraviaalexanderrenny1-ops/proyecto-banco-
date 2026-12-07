@@ -1,1 +1,20 @@
 C:\Users\User\AppData\Local\Temporary Projects\trabajo practico banco\bin\Debug\trabajo practico banco.exe.config
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.exe.config
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.exe
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\trabajo practico banco.pdb
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capaentidad.dll
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capanegocio.dll
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capa datos.dll
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\MySql.Data.dll
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capanegocio.pdb
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capaentidad.pdb
+D:\banco\proyecto-banco-\trabajo practico banco\bin\Debug\capa datos.pdb
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.AssemblyReference.cache
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.Form1.resources
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.FormInicio.resources
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo_practico_banco.Properties.Resources.resources
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.GenerateResource.cache
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.csproj.CoreCompileInputs.cache
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo .AF5A789D.Up2Date
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.exe
+D:\banco\proyecto-banco-\trabajo practico banco\obj\Debug\trabajo practico banco.pdb

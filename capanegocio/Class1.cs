@@ -58,6 +58,17 @@ namespace trabajo_practico_banco.CapaNegocio
         {
             return datos.ObtenerSaldo(usuario);
         }
+
+        public List<Movimiento> Buscar(string usuario, DateTime? desde, DateTime? hasta, string categoria)
+        {
+            if (string.IsNullOrWhiteSpace(usuario))
+                throw new ArgumentException("No se identificó al usuario.");
+
+            if (desde.HasValue && hasta.HasValue && hasta.Value.Date < desde.Value.Date)
+                throw new ArgumentException("La fecha final no puede ser menor que la fecha inicial.");
+
+            return datos.Buscar(usuario, desde, hasta, categoria);
+        }
     }
 
     public class CN_Presupuesto
